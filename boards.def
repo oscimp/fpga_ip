@@ -5,9 +5,17 @@ OUT_BIN     = rbf
 USE_QSYS    = y
 FAMILY      = "Cyclone V"
 PART        = 5CSEMA4U23C6
-BD_PRESET   = $(OSCIMP_DIGITAL_IP)/preset/de0nanoSoc_qsys_preset.tcl
-PRJ_PRESET  = $(OSCIMP_DIGITAL_IP)/preset/de0nanoSoc_prj_preset.tcl
+BD_PRESET   ?= $(OSCIMP_DIGITAL_IP)/preset/de0nanoSoc_qsys_preset.tcl
+PRJ_PRESET  ?= $(OSCIMP_DIGITAL_IP)/preset/de0nanoSoc_prj_preset.tcl
 TOOLS       = quartus
+endif
+ifeq ($(BOARD_NAME), eclypse_z7)
+OUT_BIN     = bit.bin
+USE_BD      = y
+PART        = "xc7z020clg484-1"
+PRJ_PRESET  = ""
+BD_PRESET   = "${OSCIMP_DIGITAL_IP}/preset/digilent_eclyse_z7_preset.xml"
+TOOLS       = vivado
 endif
 ifeq ($(BOARD_NAME), redpitaya)
 OUT_BIN     = bit.bin
