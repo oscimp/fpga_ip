@@ -2,3 +2,8 @@
 *.log
 simu
 *.swp
+**/*.cache
+**/*.hw
+**/*.xpr
+*_save
+*.bin
