@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE project PUBLIC "project" "project.dtd" >
+<project version="1.0" >
+  <description >
+  </description>
+  <Projinfo Part="xc7z020clg484-1" DeviceSize="xc7z020" Package="clg484" Speed="-1" />
+  <set param="PCW::DDR_RAM_HIGHADDR" value="0x3FFFFFFF" />
+  <set param="PCW::UIPARAM::DDR::ROW_ADDR_COUNT" value="15" />
+  <set param="PCW::UIPARAM::DDR::T_FAW" value="40.0" />
+  <set param="PCW::UIPARAM::DDR::DQS_TO_CLK_DELAY_0" value="0.202" />
+  <set param="PCW::UIPARAM::DDR::DQS_TO_CLK_DELAY_1" value="0.202" />
+  <set param="PCW::UIPARAM::DDR::DQS_TO_CLK_DELAY_2" value="0.029" />
+  <set param="PCW::UIPARAM::DDR::DQS_TO_CLK_DELAY_3" value="0.031" />
+  <set param="PCW::UIPARAM::DDR::BOARD_DELAY0" value="0.311" />
+  <set param="PCW::UIPARAM::DDR::BOARD_DELAY1" value="0.311" />
+  <set param="PCW::UIPARAM::DDR::BOARD_DELAY2" value="0.304" />
+  <set param="PCW::UIPARAM::DDR::BOARD_DELAY3" value="0.304" />
+  <set param="PCW::UIPARAM::DDR::DQS_0_LENGTH_MM" value="32.2611" />
+  <set param="PCW::UIPARAM::DDR::DQS_1_LENGTH_MM" value="32.2666" />
+  <set param="PCW::UIPARAM::DDR::DQS_2_LENGTH_MM" value="44.6376" />
+  <set param="PCW::UIPARAM::DDR::DQS_3_LENGTH_MM" value="44.3743" />
+  <set param="PCW::UIPARAM::DDR::DQ_0_LENGTH_MM" value="32.5236" />
+  <set param="PCW::UIPARAM::DDR::DQ_1_LENGTH_MM" value="32.3526" />
+  <set param="PCW::UIPARAM::DDR::DQ_2_LENGTH_MM" value="44.4929" />
+  <set param="PCW::UIPARAM::DDR::DQ_3_LENGTH_MM" value="44.4683" />
+  <set param="PCW::UIPARAM::DDR::CLOCK_0_LENGTH_MM" value="63.2909" />
+  <set param="PCW::UIPARAM::DDR::CLOCK_1_LENGTH_MM" value="63.2909" />
+  <set param="PCW::UIPARAM::DDR::CLOCK_2_LENGTH_MM" value="49.1639" />
+  <set param="PCW::UIPARAM::DDR::CLOCK_3_LENGTH_MM" value="49.1639" />
+  <set param="PCW::UIPARAM::DDR::DQS_0_PACKAGE_LENGTH" value="0" />
+  <set param="PCW::UIPARAM::DDR::DQS_1_PACKAGE_LENGTH" value="0" />
+  <set param="PCW::UIPARAM::DDR::DQS_2_PACKAGE_LENGTH" value="0" />
+  <set param="PCW::UIPARAM::DDR::DQS_3_PACKAGE_LENGTH" value="0" />
+  <set param="PCW::UIPARAM::DDR::DQ_0_PACKAGE_LENGTH" value="0" />
+  <set param="PCW::UIPARAM::DDR::DQ_1_PACKAGE_LENGTH" value="0" />
+  <set param="PCW::UIPARAM::DDR::DQ_2_PACKAGE_LENGTH" value="0" />
+  <set param="PCW::UIPARAM::DDR::DQ_3_PACKAGE_LENGTH" value="0" />
+  <set param="PCW::UIPARAM::DDR::CLOCK_0_PACKAGE_LENGTH" value="0" />
+  <set param="PCW::UIPARAM::DDR::CLOCK_1_PACKAGE_LENGTH" value="0" />
+  <set param="PCW::UIPARAM::DDR::CLOCK_2_PACKAGE_LENGTH" value="0" />
+  <set param="PCW::UIPARAM::DDR::CLOCK_3_PACKAGE_LENGTH" value="0" />
+  <set param="PCW::UIPARAM::DDR::DQS_0_PROPOGATION_DELAY" value="165.1" />
+  <set param="PCW::UIPARAM::DDR::DQS_1_PROPOGATION_DELAY" value="165.1" />
+  <set param="PCW::UIPARAM::DDR::DQS_2_PROPOGATION_DELAY" value="165.1" />
+  <set param="PCW::UIPARAM::DDR::DQS_3_PROPOGATION_DELAY" value="165.1" />
+  <set param="PCW::UIPARAM::DDR::DQ_0_PROPOGATION_DELAY" value="165.1" />
+  <set param="PCW::UIPARAM::DDR::DQ_1_PROPOGATION_DELAY" value="165.1" />
+  <set param="PCW::UIPARAM::DDR::DQ_2_PROPOGATION_DELAY" value="165.1" />
+  <set param="PCW::UIPARAM::DDR::DQ_3_PROPOGATION_DELAY" value="165.1" />
+  <set param="PCW::UIPARAM::DDR::CLOCK_0_PROPOGATION_DELAY" value="165.1" />
+  <set param="PCW::UIPARAM::DDR::CLOCK_1_PROPOGATION_DELAY" value="165.1" />
+  <set param="PCW::UIPARAM::DDR::CLOCK_2_PROPOGATION_DELAY" value="165.1" />
+  <set param="PCW::UIPARAM::DDR::CLOCK_3_PROPOGATION_DELAY" value="165.1" />
+  <set param="PCW::PACKAGE::DDR::DQS::TO::CLK::DELAY::0" value="0.202" />
+  <set param="PCW::PACKAGE::DDR::DQS::TO::CLK::DELAY::1" value="0.202" />
+  <set param="PCW::PACKAGE::DDR::DQS::TO::CLK::DELAY::2" value="0.029" />
+  <set param="PCW::PACKAGE::DDR::DQS::TO::CLK::DELAY::3" value="0.031" />
+  <set param="PCW::PACKAGE::DDR::BOARD::DELAY0" value="0.311" />
+  <set param="PCW::PACKAGE::DDR::BOARD::DELAY1" value="0.311" />
+  <set param="PCW::PACKAGE::DDR::BOARD::DELAY2" value="0.304" />
+  <set param="PCW::PACKAGE::DDR::BOARD::DELAY3" value="0.304" />
+  <set param="PCW::QSPI::PERIPHERAL::FREQMHZ" value="200" />
+  <set param="PCW::SDIO::PERIPHERAL::FREQMHZ" value="50" />
+  <set param="PCW::UART::PERIPHERAL::FREQMHZ" value="100" />
+  <set param="PCW::I2C::PERIPHERAL::FREQMHZ" value="111.111115" />
+  <set param="PCW::FPGA0::PERIPHERAL::FREQMHZ" value="100" />
+  <set param="PCW::ACT::APU::PERIPHERAL::FREQMHZ" value="666.666687" />
+  <set param="PCW::UIPARAM::ACT::DDR::FREQ::MHZ" value="533.333374" />
+  <set param="PCW::ACT::DCI::PERIPHERAL::FREQMHZ" value="10.158730" />
+  <set param="PCW::ACT::QSPI::PERIPHERAL::FREQMHZ" value="200.000000" />
+  <set param="PCW::ACT::SMC::PERIPHERAL::FREQMHZ" value="10.000000" />
+  <set param="PCW::ACT::ENET0::PERIPHERAL::FREQMHZ" value="125.000000" />
+  <set param="PCW::ACT::ENET1::PERIPHERAL::FREQMHZ" value="10.000000" />
+  <set param="PCW::ACT::SDIO::PERIPHERAL::FREQMHZ" value="50.000000" />
+  <set param="PCW::ACT::UART::PERIPHERAL::FREQMHZ" value="100.000000" />
+  <set param="PCW::ACT::SPI::PERIPHERAL::FREQMHZ" value="10.000000" />
+  <set param="PCW::ACT::CAN::PERIPHERAL::FREQMHZ" value="10.000000" />
+  <set param="PCW::ACT::WDT::PERIPHERAL::FREQMHZ" value="111.111115" />
+  <set param="PCW::ACT::PCAP::PERIPHERAL::FREQMHZ" value="200.000000" />
+  <set param="PCW::ACT::TPIU::PERIPHERAL::FREQMHZ" value="200.000000" />
+  <set param="PCW::ACT::FPGA0::PERIPHERAL::FREQMHZ" value="100.000000" />
+  <set param="PCW::ACT::FPGA1::PERIPHERAL::FREQMHZ" value="10.000000" />
+  <set param="PCW::ACT::FPGA2::PERIPHERAL::FREQMHZ" value="10.000000" />
+  <set param="PCW::ACT::FPGA3::PERIPHERAL::FREQMHZ" value="10.000000" />
+  <set param="PCW::ACT::TTC0::CLK0::PERIPHERAL::FREQMHZ" value="111.111115" />
+  <set param="PCW::ACT::TTC0::CLK1::PERIPHERAL::FREQMHZ" value="111.111115" />
+  <set param="PCW::ACT::TTC0::CLK2::PERIPHERAL::FREQMHZ" value="111.111115" />
+  <set param="PCW::ACT::TTC1::CLK0::PERIPHERAL::FREQMHZ" value="111.111115" />
+  <set param="PCW::ACT::TTC1::CLK1::PERIPHERAL::FREQMHZ" value="111.111115" />
+  <set param="PCW::ACT::TTC1::CLK2::PERIPHERAL::FREQMHZ" value="111.111115" />
+  <set param="PCW::CLK0:FREQ" value="100000000" />
+  <set param="PCW::CLK1:FREQ" value="10000000" />
+  <set param="PCW::CLK2:FREQ" value="10000000" />
+  <set param="PCW::CLK3:FREQ" value="10000000" />
+  <set param="PCW::QSPI::PERIPHERAL::DIVISOR0" value="5" />
+  <set param="PCW::SDIO::PERIPHERAL::DIVISOR0" value="20" />
+  <set param="PCW::UART::PERIPHERAL::DIVISOR0" value="10" />
+  <set param="PCW::FCLK0::PERIPHERAL::DIVISOR0" value="5" />
+  <set param="PCW::FCLK0::PERIPHERAL::DIVISOR1" value="2" />
+  <set param="PCW::ENET0::PERIPHERAL::DIVISOR0" value="8" />
+  <set param="PCW::PCAP::PERIPHERAL::DIVISOR0" value="5" />
+  <set param="PCW::IOPLL::CTRL::FBDIV" value="30" />
+  <set param="PCW::IO::IO::PLL_FREQMHZ" value="1000.000" />
+  <set param="PCW::SDIO::PERIPHERAL::VALID" value="1" />
+  <set param="PCW::UART::PERIPHERAL::VALID" value="1" />
+  <set param="PCW::EN::EMIO::ENET0" value="0" />
+  <set param="PCW::EN::EMIO::I2C1" value="0" />
+  <set param="PCW::EN::EMIO::CD::SDIO0" value="0" />
+  <set param="PCW::EN::EMIO::UART0" value="0" />
+  <set param="PCW::EN::QSPI" value="1" />
+  <set param="PCW::EN::ENET0" value="1" />
+  <set param="PCW::EN::GPIO" value="1" />
+  <set param="PCW::EN::I2C1" value="1" />
+  <set param="PCW::EN::SDIO0" value="1" />
+  <set param="PCW::EN::UART0" value="1" />
+  <set param="PCW::EN::USB0" value="1" />
+  <set param="PCW::PRESET::BANK1::VOLTAGE" value="LVCMOS 1.8V" />
+  <set param="PCW::UIPARAM::DDR::MEMORY_TYPE" value="DDR 3 (Low Voltage)" />
+  <set param="PCW::UIPARAM::DDR::BL" value="8" />
+  <set param="PCW::UIPARAM::DDR::PARTNO" value="MT41K256M16 RE-125" />
+  <set param="PCW::UIPARAM::DDR::DRAM_WIDTH" value="16 Bits" />
+  <set param="PCW::UIPARAM::DDR::DEVICE_CAPACITY" value="4096 MBits" />
+  <set param="PCW::QSPI::PERIPHERAL::ENABLE" value="1" />
+  <set param="PCW::QSPI::QSPI::IO" value="MIO 1 .. 6" />
+  <set param="PCW::QSPI::GRP_SINGLE_SS::ENABLE" value="1" />
+  <set param="PCW::QSPI::GRP_SINGLE_SS::IO" value="MIO 1 .. 6" />
+  <set param="PCW::QSPI::GRP_SS1::ENABLE" value="0" />
+  <set param="PCW::SINGLE_QSPI_DATA_MODE" value="x4" />
+  <set param="PCW::QSPI::GRP_IO1::ENABLE" value="0" />
+  <set param="PCW::QSPI::GRP_FBCLK::ENABLE" value="1" />
+  <set param="PCW::QSPI::GRP_FBCLK::IO" value="MIO 8" />
+  <set param="PCW::ENET0::PERIPHERAL::ENABLE" value="1" />
+  <set param="PCW::ENET0::ENET0::IO" value="MIO 16 .. 27" />
+  <set param="PCW::ENET0::GRP_MDIO::ENABLE" value="1" />
+  <set param="PCW::ENET0::GRP_MDIO::IO" value="MIO 52 .. 53" />
+  <set param="PCW::ENET::RESET::ENABLE" value="1" />
+  <set param="PCW::ENET::RESET::SELECT" value="Share reset pin" />
+  <set param="PCW::ENET0::RESET::ENABLE" value="1" />
+  <set param="PCW::ENET0::RESET::IO" value="MIO 9" />
+  <set param="PCW::SD0::PERIPHERAL::ENABLE" value="1" />
+  <set param="PCW::SD0::SD0::IO" value="MIO 40 .. 45" />
+  <set param="PCW::SD0::GRP_CD::ENABLE" value="1" />
+  <set param="PCW::SD0::GRP_CD::IO" value="MIO 47" />
+  <set param="PCW::SD0::GRP_WP::ENABLE" value="0" />
+  <set param="PCW::SD0::GRP_POW::ENABLE" value="0" />
+  <set param="PCW::UART0::PERIPHERAL::ENABLE" value="1" />
+  <set param="PCW::UART0::UART0::IO" value="MIO 14 .. 15" />
+  <set param="PCW::UART0::GRP_FULL::ENABLE" value="0" />
+  <set param="PCW::USB0::PERIPHERAL::ENABLE" value="1" />
+  <set param="PCW::USB0::USB0::IO" value="MIO 28 .. 39" />
+  <set param="PCW::USB::RESET::ENABLE" value="1" />
+  <set param="PCW::USB::RESET::SELECT" value="Share reset pin" />
+  <set param="PCW::USB0::RESET::ENABLE" value="1" />
+  <set param="PCW::USB0::RESET::IO" value="MIO 46" />
+  <set param="PCW::I2C0::RESET::ENABLE" value="0" />
+  <set param="PCW::I2C1::PERIPHERAL::ENABLE" value="1" />
+  <set param="PCW::I2C1::I2C1::IO" value="MIO 12 .. 13" />
+  <set param="PCW::I2C1::GRP_INT::ENABLE" value="0" />
+  <set param="PCW::I2C::RESET::ENABLE" value="1" />
+  <set param="PCW::I2C::RESET::SELECT" value="Share reset pin" />
+  <set param="PCW::GPIO::MIO_GPIO::ENABLE" value="1" />
+  <set param="PCW::GPIO::MIO_GPIO::IO" value="MIO" />
+  <set param="PCW::ENET0::PERIPHERAL::FREQMHZ" value="1000 Mbps" />
+  <set param="PCW::ENET0::PERIPHERAL::CLKSRC" value="IO PLL" />
+  <set param="PCW::MIO::MIO[0]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[0]::IOTYPE" value="LVCMOS 3.3V" />
+  <set param="PCW::MIO::MIO[0]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[0]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[1]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[1]::IOTYPE" value="LVCMOS 3.3V" />
+  <set param="PCW::MIO::MIO[1]::DIRECTION" value="out" />
+  <set param="PCW::MIO::MIO[1]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[2]::PULLUP" value="disabled" />
+  <set param="PCW::MIO::MIO[2]::IOTYPE" value="LVCMOS 3.3V" />
+  <set param="PCW::MIO::MIO[2]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[2]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[3]::PULLUP" value="disabled" />
+  <set param="PCW::MIO::MIO[3]::IOTYPE" value="LVCMOS 3.3V" />
+  <set param="PCW::MIO::MIO[3]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[3]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[4]::PULLUP" value="disabled" />
+  <set param="PCW::MIO::MIO[4]::IOTYPE" value="LVCMOS 3.3V" />
+  <set param="PCW::MIO::MIO[4]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[4]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[5]::PULLUP" value="disabled" />
+  <set param="PCW::MIO::MIO[5]::IOTYPE" value="LVCMOS 3.3V" />
+  <set param="PCW::MIO::MIO[5]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[5]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[6]::PULLUP" value="disabled" />
+  <set param="PCW::MIO::MIO[6]::IOTYPE" value="LVCMOS 3.3V" />
+  <set param="PCW::MIO::MIO[6]::DIRECTION" value="out" />
+  <set param="PCW::MIO::MIO[6]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[7]::PULLUP" value="disabled" />
+  <set param="PCW::MIO::MIO[7]::IOTYPE" value="LVCMOS 3.3V" />
+  <set param="PCW::MIO::MIO[7]::DIRECTION" value="out" />
+  <set param="PCW::MIO::MIO[7]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[8]::PULLUP" value="disabled" />
+  <set param="PCW::MIO::MIO[8]::IOTYPE" value="LVCMOS 3.3V" />
+  <set param="PCW::MIO::MIO[8]::DIRECTION" value="out" />
+  <set param="PCW::MIO::MIO[8]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[9]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[9]::IOTYPE" value="LVCMOS 3.3V" />
+  <set param="PCW::MIO::MIO[9]::DIRECTION" value="out" />
+  <set param="PCW::MIO::MIO[9]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[10]::PULLUP" value="disabled" />
+  <set param="PCW::MIO::MIO[10]::IOTYPE" value="LVCMOS 3.3V" />
+  <set param="PCW::MIO::MIO[10]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[10]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[11]::PULLUP" value="disabled" />
+  <set param="PCW::MIO::MIO[11]::IOTYPE" value="LVCMOS 3.3V" />
+  <set param="PCW::MIO::MIO[11]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[11]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[12]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[12]::IOTYPE" value="LVCMOS 3.3V" />
+  <set param="PCW::MIO::MIO[12]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[12]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[13]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[13]::IOTYPE" value="LVCMOS 3.3V" />
+  <set param="PCW::MIO::MIO[13]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[13]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[14]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[14]::IOTYPE" value="LVCMOS 3.3V" />
+  <set param="PCW::MIO::MIO[14]::DIRECTION" value="in" />
+  <set param="PCW::MIO::MIO[14]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[15]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[15]::IOTYPE" value="LVCMOS 3.3V" />
+  <set param="PCW::MIO::MIO[15]::DIRECTION" value="out" />
+  <set param="PCW::MIO::MIO[15]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[16]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[16]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[16]::DIRECTION" value="out" />
+  <set param="PCW::MIO::MIO[16]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[17]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[17]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[17]::DIRECTION" value="out" />
+  <set param="PCW::MIO::MIO[17]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[18]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[18]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[18]::DIRECTION" value="out" />
+  <set param="PCW::MIO::MIO[18]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[19]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[19]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[19]::DIRECTION" value="out" />
+  <set param="PCW::MIO::MIO[19]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[20]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[20]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[20]::DIRECTION" value="out" />
+  <set param="PCW::MIO::MIO[20]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[21]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[21]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[21]::DIRECTION" value="out" />
+  <set param="PCW::MIO::MIO[21]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[22]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[22]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[22]::DIRECTION" value="in" />
+  <set param="PCW::MIO::MIO[22]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[23]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[23]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[23]::DIRECTION" value="in" />
+  <set param="PCW::MIO::MIO[23]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[24]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[24]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[24]::DIRECTION" value="in" />
+  <set param="PCW::MIO::MIO[24]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[25]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[25]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[25]::DIRECTION" value="in" />
+  <set param="PCW::MIO::MIO[25]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[26]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[26]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[26]::DIRECTION" value="in" />
+  <set param="PCW::MIO::MIO[26]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[27]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[27]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[27]::DIRECTION" value="in" />
+  <set param="PCW::MIO::MIO[27]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[28]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[28]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[28]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[28]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[29]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[29]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[29]::DIRECTION" value="in" />
+  <set param="PCW::MIO::MIO[29]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[30]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[30]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[30]::DIRECTION" value="out" />
+  <set param="PCW::MIO::MIO[30]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[31]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[31]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[31]::DIRECTION" value="in" />
+  <set param="PCW::MIO::MIO[31]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[32]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[32]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[32]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[32]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[33]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[33]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[33]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[33]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[34]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[34]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[34]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[34]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[35]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[35]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[35]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[35]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[36]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[36]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[36]::DIRECTION" value="in" />
+  <set param="PCW::MIO::MIO[36]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[37]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[37]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[37]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[37]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[38]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[38]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[38]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[38]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[39]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[39]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[39]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[39]::SLEW" value="fast" />
+  <set param="PCW::MIO::MIO[40]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[40]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[40]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[40]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[41]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[41]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[41]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[41]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[42]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[42]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[42]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[42]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[43]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[43]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[43]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[43]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[44]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[44]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[44]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[44]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[45]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[45]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[45]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[45]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[46]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[46]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[46]::DIRECTION" value="out" />
+  <set param="PCW::MIO::MIO[46]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[47]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[47]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[47]::DIRECTION" value="in" />
+  <set param="PCW::MIO::MIO[47]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[48]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[48]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[48]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[48]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[49]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[49]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[49]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[49]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[50]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[50]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[50]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[50]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[51]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[51]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[51]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[51]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[52]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[52]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[52]::DIRECTION" value="out" />
+  <set param="PCW::MIO::MIO[52]::SLEW" value="slow" />
+  <set param="PCW::MIO::MIO[53]::PULLUP" value="enabled" />
+  <set param="PCW::MIO::MIO[53]::IOTYPE" value="LVCMOS 1.8V" />
+  <set param="PCW::MIO::MIO[53]::DIRECTION" value="inout" />
+  <set param="PCW::MIO::MIO[53]::SLEW" value="slow" />
+  <set param="PCW::MIO_TREE_PERIPHERALS" value="GPIO#Quad SPI Flash#Quad SPI Flash#Quad SPI Flash#Quad SPI Flash#Quad SPI Flash#Quad SPI Flash#GPIO#Quad SPI Flash#ENET Reset#GPIO#GPIO#I2C 1#I2C 1#UART 0#UART 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#USB 0#USB 0#USB 0#USB 0#USB 0#USB 0#USB 0#USB 0#USB 0#USB 0#USB 0#USB 0#SD 0#SD 0#SD 0#SD 0#SD 0#SD 0#USB Reset#SD 0#GPIO#GPIO#GPIO#GPIO#Enet 0#Enet 0" />
+  <set param="PCW::MIO_TREE_SIGNALS" value="gpio[0]#qspi0_ss_b#qspi0_io[0]#qspi0_io[1]#qspi0_io[2]#qspi0_io[3]/HOLD_B#qspi0_sclk#gpio[7]#qspi_fbclk#reset#gpio[10]#gpio[11]#scl#sda#rx#tx#tx_clk#txd[0]#txd[1]#txd[2]#txd[3]#tx_ctl#rx_clk#rxd[0]#rxd[1]#rxd[2]#rxd[3]#rx_ctl#data[4]#dir#stp#nxt#data[0]#data[1]#data[2]#data[3]#clk#data[5]#data[6]#data[7]#clk#cmd#data[0]#data[1]#data[2]#data[3]#reset#cd#gpio[48]#gpio[49]#gpio[50]#gpio[51]#mdc#mdio" />
+  <set param="PCW::FPGA_FCLK0_ENABLE" value="1" />
+</project>
